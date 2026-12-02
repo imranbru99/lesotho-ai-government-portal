@@ -1,0 +1,566 @@
+{
+  "name": "Lesotho",
+  "slug": "lesotho",
+  "iso2": "LS",
+  "accent": "#00209F",
+  "capital": "Maseru",
+  "officialName": "Kingdom of Lesotho",
+  "tagline": "Maseru desks for the Ministry of Health and the national identity card",
+  "population": "≈2.3 million",
+  "departmentsOnline": 8,
+  "languages": [
+    "Sesotho",
+    "English"
+  ],
+  "heroVariant": "classic",
+  "valueProps": [
+    "District hospital steps written for the Ministry of Health",
+    "National identity questions pointed at Home Affairs",
+    "District routing for Maseru, Leribe, and Thaba-Tseka"
+  ],
+  "priorityServices": [
+    "health",
+    "education-training",
+    "finance",
+    "home-affairs",
+    "local-government-chieftainship",
+    "agriculture-food-security"
+  ],
+  "nationalFocus": "Sending health-center, school, and national-identity files to the Maseru ministry or the district office that holds them.",
+  "geo": {
+    "levels": [
+      "District",
+      "Constituency",
+      "Community council"
+    ],
+    "regions": [
+      {
+        "name": "Maseru",
+        "districts": [
+          {
+            "name": "Maseru Central",
+            "areas": [
+              "Cathedral",
+              "Stadium",
+              "Qoaling"
+            ]
+          },
+          {
+            "name": "Lithabaneng",
+            "areas": [
+              "Lithabaneng",
+              "Thetsane",
+              "Khubetsoana"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Leribe",
+        "districts": [
+          {
+            "name": "Hlotse",
+            "areas": [
+              "Hlotse",
+              "Maputsoe",
+              "Pitseng"
+            ]
+          },
+          {
+            "name": "Maputsoe",
+            "areas": [
+              "Maputsoe",
+              "Ha Nyenye",
+              "Ha Lejone"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Mafeteng",
+        "districts": [
+          {
+            "name": "Mafeteng",
+            "areas": [
+              "Mafeteng",
+              "Tša-Kholo",
+              "Ha Ralikoti"
+            ]
+          },
+          {
+            "name": "Thabana-Morena",
+            "areas": [
+              "Thabana-Morena",
+              "Tsoloane",
+              "Ribaneng"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Mohale's Hoek",
+        "districts": [
+          {
+            "name": "Mohale's Hoek",
+            "areas": [
+              "Mohale's Hoek",
+              "Mpharane",
+              "Qalakheng"
+            ]
+          },
+          {
+            "name": "Qhalasi",
+            "areas": [
+              "Qhalasi",
+              "Taung",
+              "Phamong"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Qacha's Nek",
+        "districts": [
+          {
+            "name": "Qacha's Nek",
+            "areas": [
+              "Qacha's Nek",
+              "White Hill",
+              "Sekake"
+            ]
+          },
+          {
+            "name": "Sehlabathebe",
+            "areas": [
+              "Sehlabathebe",
+              "Mavuka",
+              "Patlong"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Thaba-Tseka",
+        "districts": [
+          {
+            "name": "Thaba-Tseka",
+            "areas": [
+              "Thaba-Tseka",
+              "Sehonghong",
+              "Mantsonyane"
+            ]
+          },
+          {
+            "name": "Mashai",
+            "areas": [
+              "Mashai",
+              "Bobete",
+              "Khohlontso"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "quality": {
+    "unique": true,
+    "featuresComplete": true,
+    "readmeContact": true,
+    "version": 2
+  },
+  "governmentForm": "Parliamentary constitutional monarchy. The King is head of state. The prime minister must command the National Assembly and forms the cabinet.",
+  "executive": "King Letsie III is head of state. Prime Minister Sam Matekane leads the government. Verified 2 December 2026.",
+  "repoDescription": "Lesotho citizen desk for Prime Minister Sam Matekane's cabinet, the Ministry of Health, and the Home Affairs identity card in Maseru.",
+  "sources": [
+    "https://www.gov.ls/",
+    "https://en.wikipedia.org/wiki/Cabinet_of_Lesotho"
+  ],
+  "ministries": [
+    {
+      "slug": "health",
+      "name": "Ministry of Health",
+      "icon": "Stethoscope",
+      "description": "The Ministry of Health runs Queen Mamohato Memorial Hospital referrals and the district hospitals and health centers.",
+      "services": [
+        {
+          "name": "Health center file",
+          "description": "A patient opens a file at the local health center Residents of Lesotho file this with Ministry of Health."
+        },
+        {
+          "name": "District hospital referral",
+          "description": "A health center refers a patient to the district hospital Residents of Lesotho file this with Ministry of Health."
+        },
+        {
+          "name": "Immunization card",
+          "description": "A clinic updates the child immunization card Residents of Lesotho file this with Ministry of Health."
+        }
+      ],
+      "commonIssues": [
+        "In Lesotho, which counter accepts Health center file when the applicant lives outside the main city",
+        "A District hospital referral file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Immunization card after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Health center file packet, matching the civil identity record.",
+        "Scan District hospital referral supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Health center file",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "A patient opens a file at the local health center Residents of Lesotho file this with Ministry of Health."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Health center file form must match the identity document Lesotho already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Health center file at Ministry of Health and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ],
+      "role": "health"
+    },
+    {
+      "slug": "education-training",
+      "name": "Ministry of Education and Training",
+      "icon": "GraduationCap",
+      "description": "Education and Training runs primary and secondary schools and the examinations council.",
+      "services": [
+        {
+          "name": "Primary school place",
+          "description": "Parents seek a place in a government primary school Residents of Lesotho file this with Ministry of Education and Training."
+        },
+        {
+          "name": "LGCSE result",
+          "description": "A candidate requests a Lesotho General Certificate of Secondary Education result Residents of Lesotho file this with Ministry of Education and Training."
+        },
+        {
+          "name": "Teacher posting",
+          "description": "A teacher asks which school the posting names Residents of Lesotho file this with Ministry of Education and Training."
+        }
+      ],
+      "commonIssues": [
+        "In Lesotho, which counter accepts Primary school place when the applicant lives outside the main city",
+        "A LGCSE result file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Teacher posting after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Primary school place packet, matching the civil identity record.",
+        "Scan LGCSE result supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Primary school place",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "Parents seek a place in a government primary school Residents of Lesotho file this with Ministry of Education and Training."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Primary school place form must match the identity document Lesotho already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Primary school place at Ministry of Education and Training and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ],
+      "role": "education"
+    },
+    {
+      "slug": "finance",
+      "name": "Ministry of Finance and Development Planning",
+      "icon": "Banknote",
+      "description": "Finance and Development Planning collects revenue and sets the budget the districts spend against.",
+      "services": [
+        {
+          "name": "Taxpayer registration",
+          "description": "A business registers with the revenue service Residents of Lesotho file this with Ministry of Finance and Development Planning."
+        },
+        {
+          "name": "Income filing",
+          "description": "A taxpayer files the income return the revenue service requires Residents of Lesotho file this with Ministry of Finance and Development Planning."
+        },
+        {
+          "name": "Tax clearance",
+          "description": "A contractor requests a tax-clearance certificate Residents of Lesotho file this with Ministry of Finance and Development Planning."
+        }
+      ],
+      "commonIssues": [
+        "In Lesotho, which counter accepts Taxpayer registration when the applicant lives outside the main city",
+        "A Income filing file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Tax clearance after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Taxpayer registration packet, matching the civil identity record.",
+        "Scan Income filing supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Taxpayer registration",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "A business registers with the revenue service Residents of Lesotho file this with Ministry of Finance and Development Planning."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Taxpayer registration form must match the identity document Lesotho already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Taxpayer registration at Ministry of Finance and Development Planning and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "home-affairs",
+      "name": "Ministry of Home Affairs",
+      "icon": "Shield",
+      "description": "Home Affairs issues the national identity card and the passport Residents of Lesotho use Ministry of Home Affairs for this work.",
+      "services": [
+        {
+          "name": "National identity card",
+          "description": "Citizens apply for the national identity card Residents of Lesotho file this with Ministry of Home Affairs."
+        },
+        {
+          "name": "Passport application",
+          "description": "Citizens apply for a passport Residents of Lesotho file this with Ministry of Home Affairs."
+        },
+        {
+          "name": "Birth certificate",
+          "description": "Parents register a birth and collect the certificate Residents of Lesotho file this with Ministry of Home Affairs."
+        }
+      ],
+      "commonIssues": [
+        "In Lesotho, which counter accepts National identity card when the applicant lives outside the main city",
+        "A Passport application file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Birth certificate after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the National identity card packet, matching the civil identity record.",
+        "Scan Passport application supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "National identity card",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "Citizens apply for the national identity card Residents of Lesotho file this with Ministry of Home Affairs."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the National identity card form must match the identity document Lesotho already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge National identity card at Ministry of Home Affairs and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "local-government-chieftainship",
+      "name": "Ministry of Local Government and Chieftainship",
+      "icon": "Landmark",
+      "description": "Local Government and Chieftainship works with community councils and principal chiefs.",
+      "services": [
+        {
+          "name": "Community council certificate",
+          "description": "A resident asks the community council for a local certificate Residents of Lesotho file this with Ministry of Local Government and Chieftainship."
+        },
+        {
+          "name": "Chief's confirmation",
+          "description": "A family asks the chief to confirm residence or a family event Residents of Lesotho file this with Ministry of Local Government and Chieftainship."
+        },
+        {
+          "name": "Land allocation query",
+          "description": "A household asks how a residential allocation is recorded Residents of Lesotho file this with Ministry of Local Government and Chieftainship."
+        }
+      ],
+      "commonIssues": [
+        "In Lesotho, which counter accepts Community council certificate when the applicant lives outside the main city",
+        "A Chief's confirmation file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Land allocation query after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Community council certificate packet, matching the civil identity record.",
+        "Scan Chief's confirmation supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Community council certificate",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "A resident asks the community council for a local certificate Residents of Lesotho file this with Ministry of Local Government and Chieftainship."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Community council certificate form must match the identity document Lesotho already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Community council certificate at Ministry of Local Government and Chieftainship and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "agriculture-food-security",
+      "name": "Ministry of Agriculture, Food Security and Nutrition",
+      "icon": "Wheat",
+      "description": "This ministry supports farmers, livestock, and nutrition programs in the districts.",
+      "services": [
+        {
+          "name": "Farmer registration",
+          "description": "A farmer registers for an input or extension program Residents of Lesotho file this with Ministry of Agriculture, Food Security and Nutrition."
+        },
+        {
+          "name": "Livestock registration",
+          "description": "A keeper registers cattle Residents of Lesotho file this with Ministry of Agriculture, Food Security and Nutrition."
+        },
+        {
+          "name": "Subsidy input list",
+          "description": "A farmer checks whether they are on the seasonal input list Residents of Lesotho file this with Ministry of Agriculture, Food Security and Nutrition."
+        }
+      ],
+      "commonIssues": [
+        "In Lesotho, which counter accepts Farmer registration when the applicant lives outside the main city",
+        "A Livestock registration file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Subsidy input list after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Farmer registration packet, matching the civil identity record.",
+        "Scan Livestock registration supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Farmer registration",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "A farmer registers for an input or extension program Residents of Lesotho file this with Ministry of Agriculture, Food Security and Nutrition."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Farmer registration form must match the identity document Lesotho already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Farmer registration at Ministry of Agriculture, Food Security and Nutrition and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "public-works-transport",
+      "name": "Ministry of Public Works and Transport",
+      "icon": "Bus",
+      "description": "Public Works and Transport licenses drivers and maintains roads Residents of Lesotho use Ministry of Public Works and Transport for this work.",
+      "services": [
+        {
+          "name": "Driving licence",
+          "description": "Drivers apply for or renew a driving licence Residents of Lesotho file this with Ministry of Public Works and Transport."
+        },
+        {
+          "name": "Vehicle licence disc",
+          "description": "Owners renew the vehicle licence disc Residents of Lesotho file this with Ministry of Public Works and Transport."
+        },
+        {
+          "name": "Road damage report",
+          "description": "A constituency reports a failed road section Residents of Lesotho file this with Ministry of Public Works and Transport."
+        }
+      ],
+      "commonIssues": [
+        "In Lesotho, which counter accepts Driving licence when the applicant lives outside the main city",
+        "A Vehicle licence disc file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Road damage report after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Driving licence packet, matching the civil identity record.",
+        "Scan Vehicle licence disc supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Driving licence",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "Drivers apply for or renew a driving licence Residents of Lesotho file this with Ministry of Public Works and Transport."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Driving licence form must match the identity document Lesotho already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Driving licence at Ministry of Public Works and Transport and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "gender-youth-social",
+      "name": "Ministry of Gender, Youth and Social Development",
+      "icon": "Users",
+      "description": "This ministry runs social development grants and youth programs Residents of Lesotho use Ministry of Gender, Youth and Social Development for this work.",
+      "services": [
+        {
+          "name": "Public assistance application",
+          "description": "A household applies for public assistance Residents of Lesotho file this with Ministry of Gender, Youth and Social Development."
+        },
+        {
+          "name": "Child grant query",
+          "description": "A caregiver asks about the child grant Residents of Lesotho file this with Ministry of Gender, Youth and Social Development."
+        },
+        {
+          "name": "Youth program intake",
+          "description": "A young person asks which youth program is open in the district Residents of Lesotho file this with Ministry of Gender, Youth and Social Development."
+        }
+      ],
+      "commonIssues": [
+        "In Lesotho, which counter accepts Public assistance application when the applicant lives outside the main city",
+        "A Child grant query file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Youth program intake after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Public assistance application packet, matching the civil identity record.",
+        "Scan Child grant query supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Public assistance application",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "A household applies for public assistance Residents of Lesotho file this with Ministry of Gender, Youth and Social Development."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Public assistance application form must match the identity document Lesotho already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Public assistance application at Ministry of Gender, Youth and Social Development and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
